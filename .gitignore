@@ -1,0 +1,49 @@
+# Personal / local notes
+PROMPT.md
+
+# Secrets & Cloud Credentials (GCP / AWS / API keys)
+.env
+.env.*
+*.pem
+*.key
+keys/
+creds/
+credentials/
+*credentials*.json
+*service-account*.json
+
+# Terraform (state files can contain sensitive data)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Local Database & Docker Volume Data
+ny_taxi_postgres_data/
+*_postgres_data/
+pgadmin_data/
+
+# Data files (too large for Git)
+*.csv
+*.csv.gz
+*.parquet
+*.db
+*.sqlite
+
+# Python & Virtual Environments
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
